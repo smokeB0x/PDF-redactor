@@ -6,7 +6,7 @@ must have a photo in the same directory as the program named redacted.png
 
 To compile yourself:
 
-pyinstaller --onefile --windowed --name "PDF Redactor" pdf_redactor_gui.py
+pyinstaller --onefile --windowed --name "PDF_Redactor" --collect-all tkinterdnd2 pdf_redactor_gui.p
 
 Requirements:
 pyinstaller
